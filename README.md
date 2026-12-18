@@ -109,7 +109,7 @@
 
 ## Ultimos articulos del blog
 
-<!-- BLOG-POST-LIST:START -->- [Cómo medir los leads de Google Ads en WordPress con GA4 y GTM](https://alejandromunozgoni.com/blog/medir-leads-google-ads-wordpress-ga4-gtm/)- [Marketing de Contenidos: Conecta Audiencia, Impulsa tu Negocio](https://alejandromunozgoni.com/blog/marketing-de-contenidos/)- [Herramientas IA Esenciales para Contenido: Texto, Imagen y Video](https://alejandromunozgoni.com/blog/herramientas-ia-texto-imagen-video/)- [SEO Local: Guía Definitiva para Conectar con Clientes Cercanos](https://alejandromunozgoni.com/blog/seo-local-guia-definitiva/)- [SEO del Futuro: Rankea tu Contenido con IA y Datos](https://alejandromunozgoni.com/blog/seo-futuro-ia-datos-rankea-contenido/)<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Tu web recibe visitas pero no consultas: cómo encontrar el problema con GA4 y UX](https://alejandromunozgoni.com/blog/tu-web-recibe-visitas-pero-no-consultas-como-encontrar-el-problema-con-ga4-y-ux/)- [Cómo saber qué campañas de Google Ads traen clientes, no solo formularios](https://alejandromunozgoni.com/blog/como-saber-que-campanas-de-google-ads-traen-clientes-no-solo-formularios/)- [Cómo medir los leads de Google Ads en WordPress con GA4 y GTM](https://alejandromunozgoni.com/blog/medir-leads-google-ads-wordpress-ga4-gtm/)- [Marketing de Contenidos: Conecta Audiencia, Impulsa tu Negocio](https://alejandromunozgoni.com/blog/marketing-de-contenidos/)- [Herramientas IA Esenciales para Contenido: Texto, Imagen y Video](https://alejandromunozgoni.com/blog/herramientas-ia-texto-imagen-video/)<!-- BLOG-POST-LIST:END -->
 
 Mas articulos en [alejandromunozgoni.com](https://alejandromunozgoni.com)
 
